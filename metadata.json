@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Calcule e Coma",
+  "description": "Seu assistente pessoal de nutrição e saúde com IA. Planeje dietas, treinos e analise refeições.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
